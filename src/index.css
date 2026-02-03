@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.active{
+    color: #FF3F3A;
+}
+.backg{
+    background-image:url(/Images/backg.png);
+}  
+
+.banner{
+    background-image: url(/Images/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
